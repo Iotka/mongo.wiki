@@ -1,4 +1,4 @@
-# How to build an replica set:
+** How to build an replica set:**
 
 1  `mongod --replSet "rs0" `
 - build replica set named "rs0"
@@ -19,7 +19,7 @@
 - check status of machines'
 
 
-# How to run:
+** How to run:**
 
 1  Open mongo shell on the primary and check status
 
