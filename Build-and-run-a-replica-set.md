@@ -15,7 +15,7 @@ How to build an replica set:
 2.3 `rs.add(<ip>)`           
 - add secondaries
 
-4` rs.status`
+2.4` rs.status`
 - check status of machines'
 
 
