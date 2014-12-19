@@ -1,25 +1,19 @@
-How to build an replica set:
+**How to build an replica set:**
 
-1  `mongod --replSet "rs0" `
-- build replica set named "rs0"
+`mongod --replSet "rs0"` build replica set
 
-2  `mongo     `             
-- mongo shell connection
+`mongo     `  mongo shell connection
 
-2.1 `rs.initiate() `         
-- initialize replica set
+`rs.initiate() `  initialize replica set
  
-2.2 `rs.conf`
-- verify
+`rs.conf` verify
 
-2.3 `rs.add(<ip>)`           
-- add secondaries
+`rs.add(<ip>)`  add secondaries
 
-2.4` rs.status`
-- check status of machines'
+` rs.status` check status of machines'
 
 
-How to run:
+**How to run:**
 
 1  Open mongo shell on the primary and check status
 
@@ -27,8 +21,6 @@ How to run:
    
 f.ex.
 
-1 `mkdir /mnt/db0  `                              
-- build folder for the database
+`mkdir /mnt/db0  ` build folder for the database
          
-2 `mongod --dbpath /mnt/db0 --replSet "rs0"`
-- test connection to replica set and save in db0
+`mongod --dbpath /mnt/db0 --replSet "rs0"` test connection to replica set and save in db0
