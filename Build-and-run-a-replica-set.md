@@ -23,4 +23,4 @@ f.ex.
 
 `mkdir /mnt/db0  ` build folder for the database
          
-`mongod --dbpath /mnt/db0 --replSet "rs0"` test connection to replica set and save in db0
+`mongod --dbpath /mnt/db0 --replSet "rs0"` test connection to replset and save in db0
