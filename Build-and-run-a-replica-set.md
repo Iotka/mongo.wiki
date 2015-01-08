@@ -27,13 +27,13 @@ f.ex.
 
 **How to build a mongo-tarball, extract, run:**
 
-1  "tar cf <foldername>.tar.gz"
+1  `tar cf <foldername>.tar.gz´
 
-2  "tar xf <foldername>.tar.gz"
+2  `tar xf <foldername>.tar.gz´
 Should have build a binary fodler with the extracted folders.
 
 3 Use mongod for bin.
 Hopefully it's alive :)
 
-Comment: You have to set you language to C, otherwise you'll get erorrs.
-"export LC_ALL=C" 
+Comment: You have to set you language to C, otherwise you'll get errors.
+`export LC_ALL=C´ 
