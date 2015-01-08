@@ -24,3 +24,16 @@ f.ex.
 `mkdir /mnt/db0  ` build folder for the database
          
 `bin/mongod --dbpath /mnt/db0 --replSet "rs0"` test connection to replset and save in db0
+
+**How to build a mongo-tarball, extract, run:**
+
+1  "tar cf <foldername>.tar.gz"
+
+2  "tar xf <foldername>.tar.gz"
+Should have build a binary fodler with the extracted folders.
+
+3 Use mongod for bin.
+Hopefully it's alive :)
+
+Comment: You have to set you language to C, otherwise you'll get erorrs.
+"export LC_ALL=C" 
