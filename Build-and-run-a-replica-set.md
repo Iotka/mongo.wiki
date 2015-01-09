@@ -44,5 +44,5 @@ Set path and test YCSB on the master:
 
 1 ` ./bin/ycsb load mongodb -p mongodb.url=mongodb://<IP>:27017 -s -P workloads/workloada `
 
-2 ` ./bin/ycsb run mongodb -p mongodb.url=mongodb://192.168.100.28:27017 -s -P workloads/workloada `
+2 ` ./bin/ycsb run mongodb -p mongodb.url=mongodb://<IP>:27017 -s -P workloads/workloada `
 
