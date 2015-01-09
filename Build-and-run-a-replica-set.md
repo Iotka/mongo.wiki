@@ -38,7 +38,7 @@ Hopefully it's alive :)
 Comment: You have to set you language to C, otherwise you'll get errors.
 ` export LC_ALL=C ` 
 
-**Run YCSB und set path** 
+**Run YCSB und set source** 
 
 Set path and test YCSB on the master:
 
