@@ -68,7 +68,7 @@ Notice:
 
 2 `db.<collection>.help()` show help for collection methods
 
-**Starting ycsb-shell for master**
+**Starting YCSB-shell for master**
 
 1 `./bin/ycsb shell mongodb -p mongodb.url=mongodb://<ip>:27017 -P workloads/workloada`
 
