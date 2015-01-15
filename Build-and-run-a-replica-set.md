@@ -46,3 +46,24 @@ Set path and test YCSB on the master:
 
 2 ` ./bin/ycsb run mongodb -p mongodb.url=mongodb://<IP>:27017 -s -P workloads/workloada `
 
+**Starting mongoshell at the master**
+
+1 switch directory to ` /mnt `
+
+2 run ` bin/mongo `
+
+**Showing MongoDB stats**
+
+1 ` show dbs ` print a list of all database
+
+2 `use <db>` switch to selected database 
+
+3 `show collections` show all collections for chosen database
+
+4 `db.<collection>.stats()` show stats for chosen collection
+
+Notice: 
+
+1 `db.help()` show help for database methods
+
+2 `db.<collection>.help()` show help for collection methods
