@@ -78,7 +78,7 @@ Notice:
 
 4 `scan key <count>` prints given key 
 
-**Changing number of recordcount*
+**Changing number of recordcount**
 
 1 `./bin/ycsb shell mongodb -p mongodb.url=mongodb://<ip>:27017 -P workloads/workloada -p recordcount=100000`
 
