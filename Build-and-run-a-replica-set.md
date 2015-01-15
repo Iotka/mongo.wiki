@@ -67,3 +67,21 @@ Notice:
 1 `db.help()` show help for database methods
 
 2 `db.<collection>.help()` show help for collection methods
+
+**Starting ycsb-shell for master**
+
+1 `./bin/ycsb shell mongodb -p mongodb.url=mongodb://<ip>:27017 -P workloads/workloada`
+
+2 `help` prints help
+
+3 `read key <key>` reads key
+
+4 `scan key <count>` prints given key 
+
+**Changing number of recordcount*
+
+1 `./bin/ycsb shell mongodb -p mongodb.url=mongodb://<ip>:27017 -P workloads/workloada -p recordcount=100000`
+
+or
+
+1 changing file ~/YCSB/workloads/workloada and sets statically number of count
