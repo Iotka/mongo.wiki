@@ -25,7 +25,9 @@ now you have to switch to blogs with `use blogs`
 
 
 **`db.blogs.setWriteConcern({w:2})`**
+
 ->asking for success of writing will be asked from the master and n-1 deamons in the ReplicaSet 
+
 ->you could set now the WriteConcern, you've got several options for setting:
 
 **Unacknowledged** `({w:0})` ->ignores errors, no testing for reachability just printing
