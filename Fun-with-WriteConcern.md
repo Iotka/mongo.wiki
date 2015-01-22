@@ -30,7 +30,7 @@ now you have to switch to blogs with `use blogs`
 
 **Unacknowledged** `({w:0})` ->ignores errors, no testing for reachability just printing
 
-**Acknowledged **`({w:1})` ->one master in the replicaSet has to be reachable(or mongo will wait)
+**Acknowledged**`({w:1})` ->one master in the replicaSet has to be reachable(or mongo will wait)
 
 **Journaled** `({w:1, j:true})` ->writes down the changes before printing success
 
