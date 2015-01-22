@@ -18,14 +18,15 @@ now you have to switch to blogs with `use blogs`
 `db.blogs.setWriteConcern({w:2})`
 ->asking for success of writing will be asked from the master and n-1 deamons in the ReplicaSet 
 ->you could set now the WriteConcern, you've got several options for setting:
+
 Unacknowledged `({w:0})` ->ignores errors, no testing for reachability just printing
+
 Acknowledged `({w:1})` ->one master in the replicaSet has to be reachable(or mongo will wait)
+
 Journaled `({w:1, j:true})` ->writes down the changes before printing success
+
 Replica Acknowledged `({w:2})` ->write-operation is usable on other machines of the ReplicaSet
 (for more information: Write Concern Reference)
-
-
-
 
 
 [0]http://docs.mongodb.org/manual/core/write-concern/
