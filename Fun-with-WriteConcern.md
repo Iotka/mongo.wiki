@@ -39,7 +39,11 @@ now you have to switch to blogs with `use blogs`
 **Replica Acknowledged** `({w:2})` ->write-operation is usable on other machines of the ReplicaSet
 (for more information: Write Concern Reference)
 
+**getLastError Mute and print wirteConcern in ycsb**
+Instead of printing the writeConcernObject we could print the writeconcern with `.getW()` in our MongoDbClient.java.
 
+
+=======><==============
 
 [0]http://docs.mongodb.org/manual/core/write-concern/
 
