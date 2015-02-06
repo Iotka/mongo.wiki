@@ -42,9 +42,9 @@ Comment: You have to set you language to C, otherwise you'll get errors.
 
 Set path and test YCSB on the master:
 
-1 ` ./bin/ycsb load mongodb -p mongodb.url=mongodb://<IP>:27017 -s -P workloads/workloada `
+1 ` ./bin/ycsb load mongodb -p debug=true -p mongodb.url=mongodb://<IP>:27017 -s -P workloads/workloada `
 
-2 ` ./bin/ycsb run mongodb -p mongodb.url=mongodb://<IP>:27017 -s -P workloads/workloada `
+2 ` ./bin/ycsb run mongodb -p debug=true -p mongodb.url=mongodb://<IP>:27017 -s -P workloads/workloada `
 
 **Starting mongoshell at the master**
 
